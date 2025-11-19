@@ -1,0 +1,4 @@
+https://api.openweathermap.org/data/2.5/weather?q=nigeria&appid=3c8af2073c03d5fe17350f5b0fb1796c&units=metric
+https://api.openweathermap.org/data/2.5/weather?q=nigeria&appid=3c8af2073c03d5fe17350f5b0fb1796c
+https://openweathermap.org/
+https://www.youtube.com/watch?v=MIYQR-Ybrn4&t=6s
